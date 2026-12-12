@@ -1,8 +1,16 @@
 # Blockchain E-Voting System
 
-A Django web app for elections. Solidity smart contracts on Polygon record 
-the votes, so each voter votes only once and results can be publicly verified.
+# Blockchain E-Voting System
 
+A decentralised e-voting system with a Django web app. Solidity smart 
+contracts on Polygon record the votes and enforce the voting rules:
+
+- Only wallets on the allowed list can vote, and only admins can add or remove them
+- Each allowed voter can vote once per pool, while the pool is open
+- Admins cannot vote
+- A pool needs at least two candidates and a valid start and end time
+
+Results can be publicly verified on Polygon.
 ## Features
 - Email login with two-factor verification (authenticator app or email code)
 - Password reset
